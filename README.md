@@ -80,6 +80,6 @@ Seeds are fixed, so running the notebook again gives (almost) the same file.
 - The inflation shift is a single constant for all ads. In reality inflation is not the same for every city and property type, so this is the biggest source of error left.
 - Only NumPy, pandas and scikit-learn are used.
 
-## Author
+## Course
 
-Amirshayan Soleimani Nia — Computer Engineering, Sharif University of Technology
+This project was done for the Machine Learning course in the Computer Engineering Department of Sharif University of Technology.
